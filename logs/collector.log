@@ -1,0 +1,926 @@
+2026-08-17 20:22:45,049 INFO youtube_collector.browser browser_start profile=.browser-profile-smoke headless=True
+2026-08-17 20:23:13,647 INFO youtube_collector.browser browser_start profile=.browser-profile-smoke headless=True
+2026-08-17 20:23:14,122 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:23:14,173 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:23:17,236 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:23:17,236 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 20:23:20,158 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=1
+2026-08-17 20:23:20,172 INFO youtube_collector.youtube comments_start video_id=J550D0xAVK8 url=https://www.youtube.com/watch?v=J550D0xAVK8
+2026-08-17 20:23:23,149 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=1 total=0 added=0 stable=1 loading=False
+2026-08-17 20:23:24,467 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=2 total=0 added=0 stable=2 loading=False
+2026-08-17 20:23:25,729 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=3 total=0 added=0 stable=3 loading=False
+2026-08-17 20:23:26,985 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=4 total=0 added=0 stable=4 loading=False
+2026-08-17 20:23:26,985 INFO youtube_collector.youtube comments_complete video_id=J550D0xAVK8 before_dedupe=0 after_dedupe=0 replies=0
+2026-08-17 20:23:26,996 INFO youtube_collector.browser browser_close profile=.browser-profile-smoke
+2026-08-17 20:23:27,519 ERROR root qa_error comment dataset is empty
+2026-08-17 20:25:57,091 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 20:25:57,538 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:25:57,575 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:26:02,933 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:26:02,933 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 20:26:06,937 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=5
+2026-08-17 20:26:07,062 INFO youtube_collector.youtube comments_start video_id=J550D0xAVK8 url=https://www.youtube.com/watch?v=J550D0xAVK8
+2026-08-17 20:26:14,453 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=1 total=0 added=0 stable=1 loading=False
+2026-08-17 20:26:15,694 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=2 total=0 added=0 stable=2 loading=False
+2026-08-17 20:26:16,936 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=3 total=0 added=0 stable=3 loading=False
+2026-08-17 20:26:18,168 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=4 total=0 added=0 stable=4 loading=False
+2026-08-17 20:26:18,169 INFO youtube_collector.youtube comments_complete video_id=J550D0xAVK8 before_dedupe=0 after_dedupe=0 replies=0
+2026-08-17 20:26:18,183 INFO youtube_collector.youtube comments_start video_id=EvtdBWH75Kk url=https://www.youtube.com/watch?v=EvtdBWH75Kk
+2026-08-17 20:26:25,376 INFO youtube_collector.youtube comments_progress video_id=EvtdBWH75Kk round=1 total=0 added=0 stable=1 loading=False
+2026-08-17 20:26:26,599 INFO youtube_collector.youtube comments_progress video_id=EvtdBWH75Kk round=2 total=0 added=0 stable=2 loading=False
+2026-08-17 20:26:27,836 INFO youtube_collector.youtube comments_progress video_id=EvtdBWH75Kk round=3 total=0 added=0 stable=3 loading=False
+2026-08-17 20:26:29,068 INFO youtube_collector.youtube comments_progress video_id=EvtdBWH75Kk round=4 total=0 added=0 stable=4 loading=False
+2026-08-17 20:26:29,069 INFO youtube_collector.youtube comments_complete video_id=EvtdBWH75Kk before_dedupe=0 after_dedupe=0 replies=0
+2026-08-17 20:26:29,085 INFO youtube_collector.youtube comments_start video_id=-w8dvdyfXQM url=https://www.youtube.com/watch?v=-w8dvdyfXQM
+2026-08-17 20:26:37,919 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=1 total=17 added=17 stable=0 loading=True
+2026-08-17 20:26:41,805 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=2 total=19 added=2 stable=0 loading=True
+2026-08-17 20:26:45,716 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=3 total=19 added=0 stable=1 loading=True
+2026-08-17 20:26:49,449 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=4 total=19 added=0 stable=2 loading=True
+2026-08-17 20:26:53,297 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=5 total=19 added=0 stable=3 loading=True
+2026-08-17 20:26:57,276 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=6 total=19 added=0 stable=4 loading=True
+2026-08-17 20:27:01,265 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=7 total=19 added=0 stable=5 loading=True
+2026-08-17 20:27:05,317 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=8 total=19 added=0 stable=6 loading=True
+2026-08-17 20:27:09,234 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=9 total=19 added=0 stable=7 loading=True
+2026-08-17 20:27:13,138 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=10 total=19 added=0 stable=8 loading=True
+2026-08-17 20:27:16,989 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=11 total=19 added=0 stable=9 loading=True
+2026-08-17 20:27:20,839 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=12 total=19 added=0 stable=10 loading=True
+2026-08-17 20:27:24,776 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=13 total=19 added=0 stable=11 loading=True
+2026-08-17 20:27:28,395 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=14 total=19 added=0 stable=12 loading=True
+2026-08-17 20:27:31,827 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=15 total=19 added=0 stable=13 loading=True
+2026-08-17 20:27:35,023 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=16 total=19 added=0 stable=14 loading=True
+2026-08-17 20:27:38,241 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=17 total=19 added=0 stable=15 loading=True
+2026-08-17 20:27:41,671 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=18 total=19 added=0 stable=16 loading=True
+2026-08-17 20:27:44,809 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=19 total=19 added=0 stable=17 loading=True
+2026-08-17 20:27:47,972 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=20 total=19 added=0 stable=18 loading=True
+2026-08-17 20:27:51,143 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=21 total=19 added=0 stable=19 loading=True
+2026-08-17 20:27:54,407 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=22 total=19 added=0 stable=20 loading=True
+2026-08-17 20:27:57,624 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=23 total=19 added=0 stable=21 loading=True
+2026-08-17 20:28:00,839 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=24 total=19 added=0 stable=22 loading=True
+2026-08-17 20:28:04,076 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=25 total=19 added=0 stable=23 loading=True
+2026-08-17 20:28:07,462 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=26 total=19 added=0 stable=24 loading=True
+2026-08-17 20:28:10,775 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=27 total=19 added=0 stable=25 loading=True
+2026-08-17 20:28:14,023 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=28 total=19 added=0 stable=26 loading=True
+2026-08-17 20:28:17,229 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=29 total=19 added=0 stable=27 loading=True
+2026-08-17 20:28:20,454 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=30 total=19 added=0 stable=28 loading=True
+2026-08-17 20:28:23,987 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=31 total=19 added=0 stable=29 loading=True
+2026-08-17 20:28:27,513 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=32 total=19 added=0 stable=30 loading=True
+2026-08-17 20:28:29,729 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 20:28:30,231 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:28:30,266 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:28:31,058 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=33 total=19 added=0 stable=31 loading=True
+2026-08-17 20:28:34,491 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=34 total=19 added=0 stable=32 loading=True
+2026-08-17 20:28:37,739 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=35 total=19 added=0 stable=33 loading=True
+2026-08-17 20:28:40,957 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=36 total=19 added=0 stable=34 loading=True
+2026-08-17 20:28:44,157 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=37 total=19 added=0 stable=35 loading=True
+2026-08-17 20:28:47,548 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=38 total=19 added=0 stable=36 loading=True
+2026-08-17 20:28:51,194 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=39 total=19 added=0 stable=37 loading=True
+2026-08-17 20:28:54,913 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=40 total=19 added=0 stable=38 loading=True
+2026-08-17 20:28:58,763 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=41 total=19 added=0 stable=39 loading=True
+2026-08-17 20:29:02,558 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=42 total=19 added=0 stable=40 loading=True
+2026-08-17 20:29:06,148 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=43 total=19 added=0 stable=41 loading=True
+2026-08-17 20:29:09,841 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=44 total=19 added=0 stable=42 loading=True
+2026-08-17 20:29:10,693 INFO youtube_collector.browser browser_close profile=.browser-profile
+2026-08-17 20:29:52,600 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 20:29:53,049 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:29:53,094 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:29:56,129 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:29:56,146 INFO root resume_skip video_id=J550D0xAVK8
+2026-08-17 20:29:56,146 INFO root resume_skip video_id=EvtdBWH75Kk
+2026-08-17 20:29:56,146 INFO youtube_collector.youtube comments_start video_id=-w8dvdyfXQM url=https://www.youtube.com/watch?v=-w8dvdyfXQM
+2026-08-17 20:30:07,724 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=1 total=19 added=19 stable=0 loading=False
+2026-08-17 20:30:10,909 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=2 total=19 added=0 stable=1 loading=False
+2026-08-17 20:30:14,055 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=3 total=19 added=0 stable=2 loading=False
+2026-08-17 20:30:17,242 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=4 total=19 added=0 stable=3 loading=False
+2026-08-17 20:30:20,526 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=5 total=19 added=0 stable=4 loading=False
+2026-08-17 20:30:20,527 INFO youtube_collector.youtube comments_complete video_id=-w8dvdyfXQM before_dedupe=19 after_dedupe=19 replies=0
+2026-08-17 20:30:20,543 INFO youtube_collector.youtube comments_start video_id=1H9eP46zuEI url=https://www.youtube.com/watch?v=1H9eP46zuEI
+2026-08-17 20:30:29,637 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=1 total=22 added=22 stable=0 loading=True
+2026-08-17 20:30:33,268 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=2 total=24 added=2 stable=0 loading=False
+2026-08-17 20:30:36,653 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=3 total=24 added=0 stable=1 loading=False
+2026-08-17 20:30:40,122 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=4 total=24 added=0 stable=2 loading=False
+2026-08-17 20:30:43,589 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=5 total=24 added=0 stable=3 loading=False
+2026-08-17 20:30:47,075 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=6 total=24 added=0 stable=4 loading=False
+2026-08-17 20:30:47,075 INFO youtube_collector.youtube comments_complete video_id=1H9eP46zuEI before_dedupe=24 after_dedupe=24 replies=0
+2026-08-17 20:30:47,089 INFO youtube_collector.youtube comments_start video_id=_XWq96ZQxFs url=https://www.youtube.com/watch?v=_XWq96ZQxFs
+2026-08-17 20:30:53,989 INFO youtube_collector.youtube comments_progress video_id=_XWq96ZQxFs round=1 total=3 added=3 stable=0 loading=False
+2026-08-17 20:30:55,443 INFO youtube_collector.youtube comments_progress video_id=_XWq96ZQxFs round=2 total=3 added=0 stable=1 loading=False
+2026-08-17 20:30:56,894 INFO youtube_collector.youtube comments_progress video_id=_XWq96ZQxFs round=3 total=3 added=0 stable=2 loading=False
+2026-08-17 20:30:58,339 INFO youtube_collector.youtube comments_progress video_id=_XWq96ZQxFs round=4 total=3 added=0 stable=3 loading=False
+2026-08-17 20:30:59,760 INFO youtube_collector.youtube comments_progress video_id=_XWq96ZQxFs round=5 total=3 added=0 stable=4 loading=False
+2026-08-17 20:30:59,760 INFO youtube_collector.youtube comments_complete video_id=_XWq96ZQxFs before_dedupe=3 after_dedupe=3 replies=0
+2026-08-17 20:30:59,772 INFO youtube_collector.browser browser_close profile=.browser-profile
+2026-08-17 20:35:36,515 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 20:35:36,998 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:35:37,045 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:35:39,948 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:35:39,948 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 20:35:43,458 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=5
+2026-08-17 20:35:43,477 INFO youtube_collector.youtube comments_start video_id=nhygSMM1zgc url=https://www.youtube.com/watch?v=nhygSMM1zgc
+2026-08-17 20:35:50,118 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=1 total=0 added=0 stable=1 loading=True
+2026-08-17 20:35:51,345 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=2 total=0 added=0 stable=2 loading=True
+2026-08-17 20:35:53,174 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=3 total=13 added=13 stable=0 loading=True
+2026-08-17 20:35:54,538 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=4 total=21 added=8 stable=0 loading=False
+2026-08-17 20:35:55,802 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=5 total=21 added=0 stable=1 loading=False
+2026-08-17 20:35:57,061 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=6 total=21 added=0 stable=2 loading=False
+2026-08-17 20:35:58,332 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=7 total=21 added=0 stable=3 loading=False
+2026-08-17 20:35:59,599 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=8 total=21 added=0 stable=4 loading=False
+2026-08-17 20:35:59,599 INFO youtube_collector.youtube comments_complete video_id=nhygSMM1zgc before_dedupe=21 after_dedupe=21 replies=0
+2026-08-17 20:35:59,615 INFO youtube_collector.youtube comments_start video_id=kY_Bl6GJyMc url=https://www.youtube.com/watch?v=kY_Bl6GJyMc
+2026-08-17 20:36:06,174 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 20:36:07,471 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 20:36:08,702 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 20:36:09,937 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 20:36:11,166 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 20:36:11,166 INFO youtube_collector.youtube comments_complete video_id=kY_Bl6GJyMc before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 20:36:11,182 INFO youtube_collector.youtube comments_start video_id=1H9eP46zuEI url=https://www.youtube.com/watch?v=1H9eP46zuEI
+2026-08-17 20:36:18,428 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=1 total=24 added=24 stable=0 loading=True
+2026-08-17 20:36:20,303 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=2 total=47 added=23 stable=0 loading=True
+2026-08-17 20:36:22,054 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=3 total=72 added=25 stable=0 loading=True
+2026-08-17 20:36:23,914 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=4 total=94 added=22 stable=0 loading=True
+2026-08-17 20:36:26,014 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=5 total=115 added=21 stable=0 loading=True
+2026-08-17 20:36:28,324 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=6 total=144 added=29 stable=0 loading=True
+2026-08-17 20:36:32,561 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=7 total=187 added=43 stable=0 loading=False
+2026-08-17 20:36:34,914 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=8 total=187 added=0 stable=1 loading=True
+2026-08-17 20:36:36,906 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=9 total=191 added=4 stable=0 loading=False
+2026-08-17 20:36:38,837 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=10 total=191 added=0 stable=1 loading=False
+2026-08-17 20:36:40,812 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=11 total=191 added=0 stable=2 loading=False
+2026-08-17 20:36:42,876 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=12 total=191 added=0 stable=3 loading=False
+2026-08-17 20:36:44,935 INFO youtube_collector.youtube comments_progress video_id=1H9eP46zuEI round=13 total=191 added=0 stable=4 loading=False
+2026-08-17 20:36:44,935 INFO youtube_collector.youtube comments_complete video_id=1H9eP46zuEI before_dedupe=191 after_dedupe=191 replies=0
+2026-08-17 20:36:44,955 INFO youtube_collector.youtube comments_start video_id=avmNFBYQLio url=https://www.youtube.com/watch?v=avmNFBYQLio
+2026-08-17 20:36:51,406 INFO youtube_collector.youtube comments_progress video_id=avmNFBYQLio round=1 total=20 added=20 stable=0 loading=True
+2026-08-17 20:36:53,312 INFO youtube_collector.youtube comments_progress video_id=avmNFBYQLio round=2 total=34 added=14 stable=0 loading=True
+2026-08-17 20:36:54,798 INFO youtube_collector.youtube comments_progress video_id=avmNFBYQLio round=3 total=35 added=1 stable=0 loading=True
+2026-08-17 20:36:56,171 INFO youtube_collector.youtube comments_progress video_id=avmNFBYQLio round=4 total=37 added=2 stable=0 loading=False
+2026-08-17 20:36:57,487 INFO youtube_collector.youtube comments_progress video_id=avmNFBYQLio round=5 total=37 added=0 stable=1 loading=False
+2026-08-17 20:36:58,869 INFO youtube_collector.youtube comments_progress video_id=avmNFBYQLio round=6 total=37 added=0 stable=2 loading=False
+2026-08-17 20:37:00,287 INFO youtube_collector.youtube comments_progress video_id=avmNFBYQLio round=7 total=37 added=0 stable=3 loading=False
+2026-08-17 20:37:01,744 INFO youtube_collector.youtube comments_progress video_id=avmNFBYQLio round=8 total=37 added=0 stable=4 loading=False
+2026-08-17 20:37:01,744 INFO youtube_collector.youtube comments_complete video_id=avmNFBYQLio before_dedupe=37 after_dedupe=37 replies=0
+2026-08-17 20:37:01,774 INFO youtube_collector.youtube comments_start video_id=rV7yUKL2l04 url=https://www.youtube.com/watch?v=rV7yUKL2l04
+2026-08-17 20:37:08,871 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=1 total=26 added=26 stable=0 loading=True
+2026-08-17 20:37:10,553 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=2 total=50 added=24 stable=0 loading=True
+2026-08-17 20:37:12,861 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=3 total=75 added=25 stable=0 loading=True
+2026-08-17 20:37:15,003 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=4 total=100 added=25 stable=0 loading=True
+2026-08-17 20:37:17,159 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=5 total=123 added=23 stable=0 loading=False
+2026-08-17 20:37:19,654 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=6 total=144 added=21 stable=0 loading=True
+2026-08-17 20:37:22,325 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=7 total=169 added=25 stable=0 loading=True
+2026-08-17 20:37:25,064 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=8 total=191 added=22 stable=0 loading=True
+2026-08-17 20:37:27,334 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=9 total=194 added=3 stable=0 loading=False
+2026-08-17 20:37:29,814 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=10 total=194 added=0 stable=1 loading=False
+2026-08-17 20:37:32,054 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=11 total=194 added=0 stable=2 loading=False
+2026-08-17 20:37:34,314 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=12 total=194 added=0 stable=3 loading=False
+2026-08-17 20:37:36,548 INFO youtube_collector.youtube comments_progress video_id=rV7yUKL2l04 round=13 total=194 added=0 stable=4 loading=False
+2026-08-17 20:37:36,548 INFO youtube_collector.youtube comments_complete video_id=rV7yUKL2l04 before_dedupe=194 after_dedupe=194 replies=0
+2026-08-17 20:37:36,579 INFO youtube_collector.browser browser_close profile=.browser-profile
+2026-08-17 20:37:37,110 ERROR root qa_error dummy marker detected
+2026-08-17 20:39:39,228 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 20:39:39,663 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:39:39,700 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:39:43,793 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:39:43,794 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 20:39:46,923 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=5
+2026-08-17 20:39:46,938 INFO youtube_collector.youtube comments_start video_id=kY_Bl6GJyMc url=https://www.youtube.com/watch?v=kY_Bl6GJyMc
+2026-08-17 20:39:53,471 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 20:39:54,717 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 20:39:55,941 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 20:39:57,175 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 20:39:58,406 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 20:39:58,407 INFO youtube_collector.youtube comments_complete video_id=kY_Bl6GJyMc before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 20:39:58,422 INFO youtube_collector.youtube comments_start video_id=nhygSMM1zgc url=https://www.youtube.com/watch?v=nhygSMM1zgc
+2026-08-17 20:40:05,007 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=1 total=20 added=20 stable=0 loading=True
+2026-08-17 20:40:07,112 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=2 total=49 added=29 stable=0 loading=True
+2026-08-17 20:40:10,095 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=3 total=81 added=32 stable=0 loading=True
+2026-08-17 20:40:13,901 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=4 total=130 added=49 stable=0 loading=False
+2026-08-17 20:40:19,097 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=5 total=166 added=36 stable=0 loading=False
+2026-08-17 20:40:24,790 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=6 total=195 added=29 stable=0 loading=True
+2026-08-17 20:40:29,730 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=7 total=226 added=31 stable=0 loading=False
+2026-08-17 20:40:34,489 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=8 total=247 added=21 stable=0 loading=True
+2026-08-17 20:40:39,005 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=9 total=269 added=22 stable=0 loading=False
+2026-08-17 20:40:43,357 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=10 total=288 added=19 stable=0 loading=False
+2026-08-17 20:40:48,022 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=11 total=308 added=20 stable=0 loading=False
+2026-08-17 20:40:52,847 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=12 total=326 added=18 stable=0 loading=False
+2026-08-17 20:40:58,092 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=13 total=346 added=20 stable=0 loading=False
+2026-08-17 20:41:03,420 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=14 total=366 added=20 stable=0 loading=False
+2026-08-17 20:41:09,502 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=15 total=386 added=20 stable=0 loading=False
+2026-08-17 20:41:15,520 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=16 total=406 added=20 stable=0 loading=False
+2026-08-17 20:41:21,401 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=17 total=426 added=20 stable=0 loading=False
+2026-08-17 20:41:27,157 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=18 total=446 added=20 stable=0 loading=False
+2026-08-17 20:41:33,972 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=19 total=466 added=20 stable=0 loading=False
+2026-08-17 20:41:40,700 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=20 total=486 added=20 stable=0 loading=False
+2026-08-17 20:41:47,294 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=21 total=506 added=20 stable=0 loading=False
+2026-08-17 20:41:54,204 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=22 total=526 added=20 stable=0 loading=False
+2026-08-17 20:42:01,670 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=23 total=544 added=18 stable=0 loading=False
+2026-08-17 20:42:07,922 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=24 total=544 added=0 stable=1 loading=False
+2026-08-17 20:42:14,419 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=25 total=544 added=0 stable=2 loading=False
+2026-08-17 20:42:21,077 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=26 total=544 added=0 stable=3 loading=False
+2026-08-17 20:42:27,415 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=27 total=544 added=0 stable=4 loading=False
+2026-08-17 20:42:27,415 INFO youtube_collector.youtube comments_complete video_id=nhygSMM1zgc before_dedupe=544 after_dedupe=544 replies=0
+2026-08-17 20:42:27,451 INFO youtube_collector.youtube comments_start video_id=8PJ3QJMTS7E url=https://www.youtube.com/watch?v=8PJ3QJMTS7E
+2026-08-17 20:42:34,047 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 20:42:35,316 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 20:42:36,540 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 20:42:37,772 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 20:42:39,003 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 20:42:39,003 INFO youtube_collector.youtube comments_complete video_id=8PJ3QJMTS7E before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 20:42:39,038 INFO youtube_collector.youtube comments_start video_id=vGwtZbIMz9M url=https://www.youtube.com/watch?v=vGwtZbIMz9M
+2026-08-17 20:42:45,402 INFO youtube_collector.youtube comments_progress video_id=vGwtZbIMz9M round=1 total=0 added=0 stable=1 loading=False
+2026-08-17 20:42:46,631 INFO youtube_collector.youtube comments_progress video_id=vGwtZbIMz9M round=2 total=0 added=0 stable=2 loading=False
+2026-08-17 20:42:47,859 INFO youtube_collector.youtube comments_progress video_id=vGwtZbIMz9M round=3 total=0 added=0 stable=3 loading=False
+2026-08-17 20:42:49,087 INFO youtube_collector.youtube comments_progress video_id=vGwtZbIMz9M round=4 total=0 added=0 stable=4 loading=False
+2026-08-17 20:42:49,087 INFO youtube_collector.youtube comments_complete video_id=vGwtZbIMz9M before_dedupe=0 after_dedupe=0 replies=0
+2026-08-17 20:42:49,129 INFO youtube_collector.youtube comments_start video_id=cpILyFq4XKE url=https://www.youtube.com/watch?v=cpILyFq4XKE
+2026-08-17 20:42:55,760 INFO youtube_collector.youtube comments_progress video_id=cpILyFq4XKE round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 20:42:57,017 INFO youtube_collector.youtube comments_progress video_id=cpILyFq4XKE round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 20:42:58,252 INFO youtube_collector.youtube comments_progress video_id=cpILyFq4XKE round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 20:42:59,479 INFO youtube_collector.youtube comments_progress video_id=cpILyFq4XKE round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 20:43:00,716 INFO youtube_collector.youtube comments_progress video_id=cpILyFq4XKE round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 20:43:00,716 INFO youtube_collector.youtube comments_complete video_id=cpILyFq4XKE before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 20:43:00,748 INFO youtube_collector.browser browser_close profile=.browser-profile
+2026-08-17 20:43:01,355 ERROR root qa_error no reply relation collected
+2026-08-17 20:47:08,483 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 20:47:08,904 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:47:08,942 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:47:11,319 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:47:11,319 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 20:47:14,594 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=5
+2026-08-17 20:47:14,612 INFO youtube_collector.youtube comments_start video_id=8PJ3QJMTS7E url=https://www.youtube.com/watch?v=8PJ3QJMTS7E
+2026-08-17 20:47:21,490 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:47:21,496 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 20:47:22,732 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:47:22,737 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 20:47:23,965 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:47:23,971 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 20:47:25,194 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:47:25,201 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 20:47:26,424 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:47:26,431 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 20:47:26,431 INFO youtube_collector.youtube comments_complete video_id=8PJ3QJMTS7E before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 20:47:26,446 INFO youtube_collector.youtube comments_start video_id=Ezjz5jWt_5o url=https://www.youtube.com/watch?v=Ezjz5jWt_5o
+2026-08-17 20:47:33,184 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:47:33,187 INFO youtube_collector.youtube comments_progress video_id=Ezjz5jWt_5o round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 20:47:34,427 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:47:34,432 INFO youtube_collector.youtube comments_progress video_id=Ezjz5jWt_5o round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 20:47:35,656 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:47:35,662 INFO youtube_collector.youtube comments_progress video_id=Ezjz5jWt_5o round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 20:47:36,886 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:47:36,891 INFO youtube_collector.youtube comments_progress video_id=Ezjz5jWt_5o round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 20:47:38,119 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:47:38,125 INFO youtube_collector.youtube comments_progress video_id=Ezjz5jWt_5o round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 20:47:38,125 INFO youtube_collector.youtube comments_complete video_id=Ezjz5jWt_5o before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 20:47:38,142 INFO youtube_collector.youtube comments_start video_id=nhygSMM1zgc url=https://www.youtube.com/watch?v=nhygSMM1zgc
+2026-08-17 20:47:44,855 INFO youtube_collector.youtube reply_expand clicked=3
+2026-08-17 20:47:45,776 INFO youtube_collector.youtube comments_dom_extract rows=23 replies=3
+2026-08-17 20:47:45,783 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=1 total=22 added=22 stable=0 loading=False
+2026-08-17 20:47:47,038 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 20:47:48,141 INFO youtube_collector.youtube comments_dom_extract rows=51 replies=11
+2026-08-17 20:47:48,179 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=2 total=50 added=28 stable=0 loading=False
+2026-08-17 20:47:49,434 INFO youtube_collector.youtube reply_expand clicked=10
+2026-08-17 20:47:50,397 INFO youtube_collector.youtube comments_dom_extract rows=85 replies=25
+2026-08-17 20:47:50,408 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=3 total=83 added=33 stable=0 loading=False
+2026-08-17 20:47:51,716 INFO youtube_collector.youtube reply_expand clicked=6
+2026-08-17 20:47:52,684 INFO youtube_collector.youtube comments_dom_extract rows=132 replies=52
+2026-08-17 20:47:52,798 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=4 total=129 added=46 stable=0 loading=False
+2026-08-17 20:47:54,128 INFO youtube_collector.youtube reply_expand clicked=3
+2026-08-17 20:47:55,087 INFO youtube_collector.youtube comments_dom_extract rows=169 replies=69
+2026-08-17 20:47:55,135 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=5 total=165 added=36 stable=0 loading=False
+2026-08-17 20:47:56,402 INFO youtube_collector.youtube reply_expand clicked=3
+2026-08-17 20:47:57,366 INFO youtube_collector.youtube comments_dom_extract rows=189 replies=69
+2026-08-17 20:47:57,386 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=6 total=185 added=20 stable=0 loading=False
+2026-08-17 20:47:58,912 INFO youtube_collector.youtube reply_expand clicked=5
+2026-08-17 20:47:59,876 INFO youtube_collector.youtube comments_dom_extract rows=224 replies=84
+2026-08-17 20:47:59,896 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=7 total=220 added=35 stable=0 loading=False
+2026-08-17 20:48:01,246 INFO youtube_collector.youtube comments_dom_extract rows=245 replies=85
+2026-08-17 20:48:01,284 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=8 total=240 added=20 stable=0 loading=False
+2026-08-17 20:48:02,655 INFO youtube_collector.youtube comments_dom_extract rows=245 replies=85
+2026-08-17 20:48:02,693 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=9 total=240 added=0 stable=1 loading=True
+2026-08-17 20:48:04,041 INFO youtube_collector.youtube comments_dom_extract rows=265 replies=85
+2026-08-17 20:48:04,072 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=10 total=260 added=20 stable=0 loading=False
+2026-08-17 20:48:05,455 INFO youtube_collector.youtube comments_dom_extract rows=285 replies=85
+2026-08-17 20:48:05,485 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=11 total=279 added=19 stable=0 loading=False
+2026-08-17 20:48:06,891 INFO youtube_collector.youtube comments_dom_extract rows=305 replies=85
+2026-08-17 20:48:06,920 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=12 total=295 added=16 stable=0 loading=False
+2026-08-17 20:48:08,317 INFO youtube_collector.youtube comments_dom_extract rows=325 replies=85
+2026-08-17 20:48:08,351 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=13 total=315 added=20 stable=0 loading=False
+2026-08-17 20:48:09,780 INFO youtube_collector.youtube comments_dom_extract rows=345 replies=85
+2026-08-17 20:48:09,817 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=14 total=334 added=19 stable=0 loading=False
+2026-08-17 20:48:11,311 INFO youtube_collector.youtube comments_dom_extract rows=365 replies=85
+2026-08-17 20:48:11,359 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=15 total=354 added=20 stable=0 loading=False
+2026-08-17 20:48:12,777 INFO youtube_collector.youtube comments_dom_extract rows=385 replies=85
+2026-08-17 20:48:12,829 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=16 total=373 added=19 stable=0 loading=False
+2026-08-17 20:48:14,263 INFO youtube_collector.youtube comments_dom_extract rows=405 replies=85
+2026-08-17 20:48:14,310 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=17 total=393 added=20 stable=0 loading=False
+2026-08-17 20:48:15,816 INFO youtube_collector.youtube comments_dom_extract rows=425 replies=85
+2026-08-17 20:48:15,857 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=18 total=413 added=20 stable=0 loading=False
+2026-08-17 20:48:17,351 INFO youtube_collector.youtube comments_dom_extract rows=445 replies=85
+2026-08-17 20:48:17,410 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=19 total=433 added=20 stable=0 loading=False
+2026-08-17 20:48:18,863 INFO youtube_collector.youtube comments_dom_extract rows=465 replies=85
+2026-08-17 20:48:18,914 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=20 total=453 added=20 stable=0 loading=False
+2026-08-17 20:48:20,418 INFO youtube_collector.youtube comments_dom_extract rows=485 replies=85
+2026-08-17 20:48:20,469 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=21 total=473 added=20 stable=0 loading=False
+2026-08-17 20:48:21,979 INFO youtube_collector.youtube comments_dom_extract rows=505 replies=85
+2026-08-17 20:48:22,041 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=22 total=493 added=20 stable=0 loading=False
+2026-08-17 20:48:23,633 INFO youtube_collector.youtube comments_dom_extract rows=525 replies=85
+2026-08-17 20:48:23,689 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=23 total=513 added=20 stable=0 loading=False
+2026-08-17 20:48:25,262 INFO youtube_collector.youtube comments_dom_extract rows=543 replies=85
+2026-08-17 20:48:25,335 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=24 total=531 added=18 stable=0 loading=False
+2026-08-17 20:48:26,860 INFO youtube_collector.youtube comments_dom_extract rows=543 replies=85
+2026-08-17 20:48:26,914 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=25 total=531 added=0 stable=1 loading=False
+2026-08-17 20:48:28,365 INFO youtube_collector.youtube comments_dom_extract rows=543 replies=85
+2026-08-17 20:48:28,418 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=26 total=531 added=0 stable=2 loading=False
+2026-08-17 20:48:29,887 INFO youtube_collector.youtube comments_dom_extract rows=543 replies=85
+2026-08-17 20:48:29,971 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=27 total=531 added=0 stable=3 loading=False
+2026-08-17 20:48:31,467 INFO youtube_collector.youtube comments_dom_extract rows=543 replies=85
+2026-08-17 20:48:31,515 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=28 total=531 added=0 stable=4 loading=False
+2026-08-17 20:48:31,515 INFO youtube_collector.youtube comments_complete video_id=nhygSMM1zgc before_dedupe=531 after_dedupe=531 replies=83
+2026-08-17 20:48:31,552 INFO youtube_collector.youtube comments_start video_id=J550D0xAVK8 url=https://www.youtube.com/watch?v=J550D0xAVK8
+2026-08-17 20:48:38,468 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 20:48:38,472 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=1 total=0 added=0 stable=1 loading=False
+2026-08-17 20:48:39,699 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 20:48:39,703 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=2 total=0 added=0 stable=2 loading=False
+2026-08-17 20:48:40,925 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 20:48:40,931 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=3 total=0 added=0 stable=3 loading=False
+2026-08-17 20:48:42,156 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 20:48:42,161 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=4 total=0 added=0 stable=4 loading=False
+2026-08-17 20:48:42,161 INFO youtube_collector.youtube comments_complete video_id=J550D0xAVK8 before_dedupe=0 after_dedupe=0 replies=0
+2026-08-17 20:48:42,205 INFO youtube_collector.youtube comments_start video_id=kY_Bl6GJyMc url=https://www.youtube.com/watch?v=kY_Bl6GJyMc
+2026-08-17 20:48:48,725 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:48:48,729 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 20:48:49,991 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:48:49,996 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 20:48:51,224 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:48:51,228 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 20:48:52,450 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:48:52,457 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 20:48:53,679 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:48:53,685 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 20:48:53,685 INFO youtube_collector.youtube comments_complete video_id=kY_Bl6GJyMc before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 20:48:53,718 INFO youtube_collector.browser browser_close profile=.browser-profile
+2026-08-17 20:49:14,182 INFO youtube_collector.browser browser_start profile=.browser-profile-resume-test headless=True
+2026-08-17 20:49:14,684 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:49:14,729 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:49:19,685 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:49:19,685 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 20:49:23,289 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=3
+2026-08-17 20:49:23,315 INFO youtube_collector.youtube comments_start video_id=J550D0xAVK8 url=https://www.youtube.com/watch?v=J550D0xAVK8
+2026-08-17 20:49:29,558 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 20:49:29,564 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=1 total=0 added=0 stable=1 loading=False
+2026-08-17 20:49:30,785 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 20:49:30,791 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=2 total=0 added=0 stable=2 loading=False
+2026-08-17 20:49:32,019 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 20:49:32,024 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=3 total=0 added=0 stable=3 loading=False
+2026-08-17 20:49:33,258 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 20:49:33,266 INFO youtube_collector.youtube comments_progress video_id=J550D0xAVK8 round=4 total=0 added=0 stable=4 loading=False
+2026-08-17 20:49:33,266 INFO youtube_collector.youtube comments_complete video_id=J550D0xAVK8 before_dedupe=0 after_dedupe=0 replies=0
+2026-08-17 20:49:33,293 INFO youtube_collector.youtube comments_start video_id=8PJ3QJMTS7E url=https://www.youtube.com/watch?v=8PJ3QJMTS7E
+2026-08-17 20:49:39,603 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:49:39,607 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 20:49:40,845 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:49:40,850 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 20:49:42,080 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:49:42,086 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 20:49:43,303 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:49:43,311 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 20:49:44,543 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:49:44,551 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 20:49:44,551 INFO youtube_collector.youtube comments_complete video_id=8PJ3QJMTS7E before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 20:49:44,566 INFO youtube_collector.youtube comments_start video_id=98E1tim7GF0 url=https://www.youtube.com/watch?v=98E1tim7GF0
+2026-08-17 20:49:51,163 INFO youtube_collector.youtube reply_expand clicked=3
+2026-08-17 20:49:52,088 INFO youtube_collector.youtube comments_dom_extract rows=20 replies=0
+2026-08-17 20:49:52,095 INFO youtube_collector.youtube comments_progress video_id=98E1tim7GF0 round=1 total=20 added=20 stable=0 loading=False
+2026-08-17 20:49:53,343 INFO youtube_collector.youtube reply_expand clicked=5
+2026-08-17 20:49:54,269 INFO youtube_collector.youtube comments_dom_extract rows=46 replies=6
+2026-08-17 20:49:54,279 INFO youtube_collector.youtube comments_progress video_id=98E1tim7GF0 round=2 total=46 added=26 stable=0 loading=False
+2026-08-17 20:49:55,522 INFO youtube_collector.youtube reply_expand clicked=2
+2026-08-17 20:49:56,457 INFO youtube_collector.youtube comments_dom_extract rows=66 replies=6
+2026-08-17 20:49:56,470 INFO youtube_collector.youtube comments_progress video_id=98E1tim7GF0 round=3 total=65 added=19 stable=0 loading=False
+2026-08-17 20:49:57,719 INFO youtube_collector.youtube reply_expand clicked=5
+2026-08-17 20:49:58,656 INFO youtube_collector.youtube comments_dom_extract rows=87 replies=7
+2026-08-17 20:49:58,672 INFO youtube_collector.youtube comments_progress video_id=98E1tim7GF0 round=4 total=86 added=21 stable=0 loading=False
+2026-08-17 20:49:59,951 INFO youtube_collector.youtube reply_expand clicked=5
+2026-08-17 20:50:00,905 INFO youtube_collector.youtube comments_dom_extract rows=110 replies=10
+2026-08-17 20:50:00,923 INFO youtube_collector.youtube comments_progress video_id=98E1tim7GF0 round=5 total=109 added=23 stable=0 loading=False
+2026-08-17 20:50:02,202 INFO youtube_collector.youtube reply_expand clicked=5
+2026-08-17 20:50:03,153 INFO youtube_collector.youtube comments_dom_extract rows=130 replies=17
+2026-08-17 20:50:03,184 INFO youtube_collector.youtube comments_progress video_id=98E1tim7GF0 round=6 total=129 added=20 stable=0 loading=False
+2026-08-17 20:50:04,497 INFO youtube_collector.youtube comments_dom_extract rows=135 replies=22
+2026-08-17 20:50:04,516 INFO youtube_collector.youtube comments_progress video_id=98E1tim7GF0 round=7 total=134 added=5 stable=0 loading=False
+2026-08-17 20:50:05,829 INFO youtube_collector.youtube comments_dom_extract rows=135 replies=22
+2026-08-17 20:50:05,858 INFO youtube_collector.youtube comments_progress video_id=98E1tim7GF0 round=8 total=134 added=0 stable=1 loading=False
+2026-08-17 20:50:07,136 INFO youtube_collector.youtube comments_dom_extract rows=135 replies=22
+2026-08-17 20:50:07,153 INFO youtube_collector.youtube comments_progress video_id=98E1tim7GF0 round=9 total=134 added=0 stable=2 loading=False
+2026-08-17 20:50:08,437 INFO youtube_collector.youtube comments_dom_extract rows=135 replies=22
+2026-08-17 20:50:08,459 INFO youtube_collector.youtube comments_progress video_id=98E1tim7GF0 round=10 total=134 added=0 stable=3 loading=False
+2026-08-17 20:50:09,768 INFO youtube_collector.youtube comments_dom_extract rows=135 replies=22
+2026-08-17 20:50:09,790 INFO youtube_collector.youtube comments_progress video_id=98E1tim7GF0 round=11 total=134 added=0 stable=4 loading=False
+2026-08-17 20:50:09,791 INFO youtube_collector.youtube comments_complete video_id=98E1tim7GF0 before_dedupe=134 after_dedupe=134 replies=22
+2026-08-17 20:50:09,814 INFO youtube_collector.browser browser_close profile=.browser-profile-resume-test
+2026-08-17 20:50:26,497 INFO youtube_collector.browser browser_start profile=.browser-profile-resume-test2 headless=True
+2026-08-17 20:50:27,001 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:50:27,030 INFO httpx HTTP Request: GET https://api.github.com/repos/CloakHQ/cloakbrowser/releases?per_page=10 "HTTP/1.1 200 OK"
+2026-08-17 20:50:27,047 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:50:32,852 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:50:32,852 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 20:50:36,833 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=3
+2026-08-17 20:50:36,852 INFO youtube_collector.youtube comments_start video_id=4GZ-xcKLNMY url=https://www.youtube.com/watch?v=4GZ-xcKLNMY
+2026-08-17 20:50:43,256 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:50:43,263 INFO youtube_collector.youtube comments_progress video_id=4GZ-xcKLNMY round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 20:50:44,505 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:50:44,513 INFO youtube_collector.youtube comments_progress video_id=4GZ-xcKLNMY round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 20:50:45,732 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:50:45,736 INFO youtube_collector.youtube comments_progress video_id=4GZ-xcKLNMY round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 20:50:46,963 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:50:46,969 INFO youtube_collector.youtube comments_progress video_id=4GZ-xcKLNMY round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 20:50:48,188 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 20:50:48,194 INFO youtube_collector.youtube comments_progress video_id=4GZ-xcKLNMY round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 20:50:48,194 INFO youtube_collector.youtube comments_complete video_id=4GZ-xcKLNMY before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 20:50:48,209 INFO youtube_collector.youtube comments_start video_id=EvtdBWH75Kk url=https://www.youtube.com/watch?v=EvtdBWH75Kk
+2026-08-17 20:50:55,281 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 20:50:55,286 INFO youtube_collector.youtube comments_progress video_id=EvtdBWH75Kk round=1 total=0 added=0 stable=1 loading=False
+2026-08-17 20:50:56,510 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 20:50:56,514 INFO youtube_collector.youtube comments_progress video_id=EvtdBWH75Kk round=2 total=0 added=0 stable=2 loading=True
+2026-08-17 20:50:57,739 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 20:50:57,745 INFO youtube_collector.youtube comments_progress video_id=EvtdBWH75Kk round=3 total=0 added=0 stable=3 loading=False
+2026-08-17 20:50:58,969 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 20:50:58,977 INFO youtube_collector.youtube comments_progress video_id=EvtdBWH75Kk round=4 total=0 added=0 stable=4 loading=False
+2026-08-17 20:50:58,977 INFO youtube_collector.youtube comments_complete video_id=EvtdBWH75Kk before_dedupe=0 after_dedupe=0 replies=0
+2026-08-17 20:50:59,256 INFO youtube_collector.youtube comments_start video_id=-w8dvdyfXQM url=https://www.youtube.com/watch?v=-w8dvdyfXQM
+2026-08-17 20:51:05,301 INFO youtube_collector.youtube reply_expand clicked=16
+2026-08-17 20:51:06,227 INFO youtube_collector.youtube comments_dom_extract rows=23 replies=3
+2026-08-17 20:51:06,235 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=1 total=19 added=19 stable=0 loading=False
+2026-08-17 20:51:07,484 INFO youtube_collector.youtube reply_expand clicked=8
+2026-08-17 20:51:08,412 INFO youtube_collector.youtube comments_dom_extract rows=39 replies=7
+2026-08-17 20:51:08,421 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=2 total=24 added=5 stable=0 loading=False
+2026-08-17 20:51:09,684 INFO youtube_collector.youtube comments_dom_extract rows=43 replies=11
+2026-08-17 20:51:09,694 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=3 total=25 added=1 stable=0 loading=False
+2026-08-17 20:51:10,981 INFO youtube_collector.youtube comments_dom_extract rows=43 replies=11
+2026-08-17 20:51:10,989 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=4 total=25 added=0 stable=1 loading=False
+2026-08-17 20:51:12,242 INFO youtube_collector.youtube comments_dom_extract rows=43 replies=11
+2026-08-17 20:51:12,255 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=5 total=25 added=0 stable=2 loading=False
+2026-08-17 20:51:13,492 INFO youtube_collector.youtube comments_dom_extract rows=43 replies=11
+2026-08-17 20:51:13,501 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=6 total=25 added=0 stable=3 loading=False
+2026-08-17 20:51:14,743 INFO youtube_collector.youtube comments_dom_extract rows=43 replies=11
+2026-08-17 20:51:14,753 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=7 total=25 added=0 stable=4 loading=False
+2026-08-17 20:51:14,753 INFO youtube_collector.youtube comments_complete video_id=-w8dvdyfXQM before_dedupe=25 after_dedupe=25 replies=6
+2026-08-17 20:51:14,769 INFO youtube_collector.browser browser_close profile=.browser-profile-resume-test2
+2026-08-17 20:51:42,440 INFO youtube_collector.browser browser_start profile=.browser-profile-resume-test3 headless=True
+2026-08-17 20:51:43,432 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:51:43,477 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:51:48,202 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:51:48,221 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 20:51:52,255 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=3
+2026-08-17 20:51:52,699 INFO youtube_collector.youtube comments_start video_id=GSN0MJF_LLM url=https://www.youtube.com/watch?v=GSN0MJF_LLM
+2026-08-17 20:51:59,224 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 20:52:00,142 INFO youtube_collector.youtube comments_dom_extract rows=20 replies=0
+2026-08-17 20:52:00,151 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=1 total=19 added=19 stable=0 loading=True
+2026-08-17 20:52:11,949 INFO youtube_collector.browser browser_start profile=.browser-profile-resume-test3 headless=True
+2026-08-17 20:52:12,430 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:52:12,477 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:52:13,774 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:52:13,803 INFO youtube_collector.youtube comments_start video_id=GSN0MJF_LLM url=https://www.youtube.com/watch?v=GSN0MJF_LLM
+2026-08-17 20:52:19,982 INFO youtube_collector.youtube reply_expand clicked=4
+2026-08-17 20:52:20,909 INFO youtube_collector.youtube comments_dom_extract rows=30 replies=10
+2026-08-17 20:52:20,917 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=1 total=28 added=28 stable=0 loading=False
+2026-08-17 20:52:22,174 INFO youtube_collector.youtube reply_expand clicked=3
+2026-08-17 20:52:23,108 INFO youtube_collector.youtube comments_dom_extract rows=54 replies=14
+2026-08-17 20:52:23,116 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=2 total=52 added=24 stable=0 loading=False
+2026-08-17 20:52:24,385 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 20:52:25,321 INFO youtube_collector.youtube comments_dom_extract rows=74 replies=14
+2026-08-17 20:52:25,360 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=3 total=71 added=19 stable=0 loading=True
+2026-08-17 20:52:26,634 INFO youtube_collector.youtube reply_expand clicked=2
+2026-08-17 20:52:27,558 INFO youtube_collector.youtube comments_dom_extract rows=95 replies=15
+2026-08-17 20:52:27,569 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=4 total=92 added=21 stable=0 loading=False
+2026-08-17 20:52:28,846 INFO youtube_collector.youtube reply_expand clicked=10
+2026-08-17 20:52:29,792 INFO youtube_collector.youtube comments_dom_extract rows=118 replies=18
+2026-08-17 20:52:29,805 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=5 total=114 added=22 stable=0 loading=False
+2026-08-17 20:52:31,062 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 20:52:32,006 INFO youtube_collector.youtube comments_dom_extract rows=128 replies=20
+2026-08-17 20:52:32,019 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=6 total=123 added=9 stable=0 loading=False
+2026-08-17 20:52:33,303 INFO youtube_collector.youtube comments_dom_extract rows=128 replies=20
+2026-08-17 20:52:33,320 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=7 total=123 added=0 stable=1 loading=False
+2026-08-17 20:52:34,605 INFO youtube_collector.youtube comments_dom_extract rows=128 replies=20
+2026-08-17 20:52:34,620 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=8 total=123 added=0 stable=2 loading=False
+2026-08-17 20:52:35,884 INFO youtube_collector.youtube comments_dom_extract rows=128 replies=20
+2026-08-17 20:52:35,900 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=9 total=123 added=0 stable=3 loading=False
+2026-08-17 20:52:37,164 INFO youtube_collector.youtube comments_dom_extract rows=128 replies=20
+2026-08-17 20:52:37,183 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=10 total=123 added=0 stable=4 loading=False
+2026-08-17 20:52:37,184 INFO youtube_collector.youtube comments_complete video_id=GSN0MJF_LLM before_dedupe=123 after_dedupe=123 replies=19
+2026-08-17 20:52:37,204 INFO youtube_collector.youtube comments_start video_id=2Dq12itDLKY url=https://www.youtube.com/watch?v=2Dq12itDLKY
+2026-08-17 20:52:43,863 INFO youtube_collector.youtube reply_expand clicked=10
+2026-08-17 20:52:44,784 INFO youtube_collector.youtube comments_dom_extract rows=13 replies=1
+2026-08-17 20:52:44,792 INFO youtube_collector.youtube comments_progress video_id=2Dq12itDLKY round=1 total=10 added=10 stable=0 loading=False
+2026-08-17 20:52:46,039 INFO youtube_collector.youtube comments_dom_extract rows=17 replies=5
+2026-08-17 20:52:46,046 INFO youtube_collector.youtube comments_progress video_id=2Dq12itDLKY round=2 total=14 added=4 stable=0 loading=False
+2026-08-17 20:52:47,295 INFO youtube_collector.youtube comments_dom_extract rows=17 replies=5
+2026-08-17 20:52:47,301 INFO youtube_collector.youtube comments_progress video_id=2Dq12itDLKY round=3 total=14 added=0 stable=1 loading=False
+2026-08-17 20:52:48,523 INFO youtube_collector.youtube comments_dom_extract rows=17 replies=5
+2026-08-17 20:52:48,531 INFO youtube_collector.youtube comments_progress video_id=2Dq12itDLKY round=4 total=14 added=0 stable=2 loading=False
+2026-08-17 20:52:49,751 INFO youtube_collector.youtube comments_dom_extract rows=17 replies=5
+2026-08-17 20:52:49,757 INFO youtube_collector.youtube comments_progress video_id=2Dq12itDLKY round=5 total=14 added=0 stable=3 loading=False
+2026-08-17 20:52:50,981 INFO youtube_collector.youtube comments_dom_extract rows=17 replies=5
+2026-08-17 20:52:50,988 INFO youtube_collector.youtube comments_progress video_id=2Dq12itDLKY round=6 total=14 added=0 stable=4 loading=False
+2026-08-17 20:52:50,988 INFO youtube_collector.youtube comments_complete video_id=2Dq12itDLKY before_dedupe=14 after_dedupe=14 replies=5
+2026-08-17 20:52:51,009 INFO youtube_collector.youtube comments_start video_id=-w8dvdyfXQM url=https://www.youtube.com/watch?v=-w8dvdyfXQM
+2026-08-17 20:52:58,597 INFO youtube_collector.youtube reply_expand clicked=16
+2026-08-17 20:52:59,514 INFO youtube_collector.youtube comments_dom_extract rows=25 replies=5
+2026-08-17 20:52:59,522 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=1 total=21 added=21 stable=0 loading=False
+2026-08-17 20:53:00,772 INFO youtube_collector.youtube reply_expand clicked=8
+2026-08-17 20:53:01,706 INFO youtube_collector.youtube comments_dom_extract rows=41 replies=9
+2026-08-17 20:53:01,718 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=2 total=26 added=5 stable=0 loading=False
+2026-08-17 20:53:02,990 INFO youtube_collector.youtube comments_dom_extract rows=42 replies=10
+2026-08-17 20:53:03,001 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=3 total=26 added=0 stable=1 loading=True
+2026-08-17 20:53:04,281 INFO youtube_collector.youtube comments_dom_extract rows=43 replies=11
+2026-08-17 20:53:04,289 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=4 total=26 added=0 stable=2 loading=True
+2026-08-17 20:53:05,541 INFO youtube_collector.youtube comments_dom_extract rows=44 replies=12
+2026-08-17 20:53:05,551 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=5 total=27 added=1 stable=0 loading=False
+2026-08-17 20:53:06,818 INFO youtube_collector.youtube comments_dom_extract rows=44 replies=12
+2026-08-17 20:53:06,826 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=6 total=27 added=0 stable=1 loading=False
+2026-08-17 20:53:08,069 INFO youtube_collector.youtube comments_dom_extract rows=44 replies=12
+2026-08-17 20:53:08,079 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=7 total=27 added=0 stable=2 loading=False
+2026-08-17 20:53:09,316 INFO youtube_collector.youtube comments_dom_extract rows=44 replies=12
+2026-08-17 20:53:09,325 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=8 total=27 added=0 stable=3 loading=False
+2026-08-17 20:53:10,557 INFO youtube_collector.youtube comments_dom_extract rows=44 replies=12
+2026-08-17 20:53:10,567 INFO youtube_collector.youtube comments_progress video_id=-w8dvdyfXQM round=9 total=27 added=0 stable=4 loading=False
+2026-08-17 20:53:10,567 INFO youtube_collector.youtube comments_complete video_id=-w8dvdyfXQM before_dedupe=27 after_dedupe=27 replies=8
+2026-08-17 20:53:10,589 INFO youtube_collector.browser browser_close profile=.browser-profile-resume-test3
+2026-08-17 20:53:11,149 ERROR root qa_error orphan reply: Ugy6O23_wYW3uhFwo_p4AaABAg.AYyOoiocqgfAZXARkZ01Hb
+2026-08-17 20:53:11,149 ERROR root qa_error orphan reply: Ugz5wrq6i-84Y3mTdRp4AaABAg.A_bapmgd1fzA_bb4noq-sk
+2026-08-17 20:54:03,670 INFO youtube_collector.browser browser_start profile=.browser-profile-resume-test3 headless=True
+2026-08-17 20:54:04,192 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:54:04,244 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:54:07,541 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:54:07,567 INFO root resume_skip video_id=GSN0MJF_LLM
+2026-08-17 20:54:07,567 INFO root resume_skip video_id=2Dq12itDLKY
+2026-08-17 20:54:07,567 INFO root resume_skip video_id=-w8dvdyfXQM
+2026-08-17 20:54:07,567 INFO youtube_collector.browser browser_close profile=.browser-profile-resume-test3
+2026-08-17 20:56:31,815 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 20:56:32,331 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:56:32,378 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:56:35,467 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:56:35,505 INFO root resume_skip video_id=8PJ3QJMTS7E
+2026-08-17 20:56:35,506 INFO root resume_skip video_id=Ezjz5jWt_5o
+2026-08-17 20:56:35,506 INFO root resume_skip video_id=nhygSMM1zgc
+2026-08-17 20:56:35,506 INFO root resume_skip video_id=J550D0xAVK8
+2026-08-17 20:56:35,506 INFO root resume_skip video_id=kY_Bl6GJyMc
+2026-08-17 20:56:35,506 INFO youtube_collector.browser browser_close profile=.browser-profile
+2026-08-17 21:02:43,570 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 21:02:44,056 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 21:02:44,093 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 21:02:46,929 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 21:02:46,929 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 21:02:49,658 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=5
+2026-08-17 21:02:49,672 INFO youtube_collector.youtube comments_start video_id=nhygSMM1zgc url=https://www.youtube.com/watch?v=nhygSMM1zgc
+2026-08-17 21:02:57,140 INFO youtube_collector.youtube reply_expand clicked=3
+2026-08-17 21:02:58,055 INFO youtube_collector.youtube comments_dom_extract rows=23 replies=3
+2026-08-17 21:02:58,061 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=1 total=22 added=22 stable=0 loading=False
+2026-08-17 21:02:59,318 INFO youtube_collector.youtube reply_expand clicked=7
+2026-08-17 21:03:00,237 INFO youtube_collector.youtube comments_dom_extract rows=51 replies=11
+2026-08-17 21:03:00,244 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=2 total=50 added=28 stable=0 loading=False
+2026-08-17 21:03:01,492 INFO youtube_collector.youtube reply_expand clicked=4
+2026-08-17 21:03:02,421 INFO youtube_collector.youtube comments_dom_extract rows=83 replies=23
+2026-08-17 21:03:02,432 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=3 total=81 added=31 stable=0 loading=False
+2026-08-17 21:03:03,689 INFO youtube_collector.youtube reply_expand clicked=4
+2026-08-17 21:03:04,617 INFO youtube_collector.youtube comments_dom_extract rows=109 replies=29
+2026-08-17 21:03:04,630 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=4 total=106 added=25 stable=0 loading=True
+2026-08-17 21:03:05,881 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 21:03:06,817 INFO youtube_collector.youtube comments_dom_extract rows=133 replies=33
+2026-08-17 21:03:06,837 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=5 total=129 added=23 stable=0 loading=True
+2026-08-17 21:03:08,092 INFO youtube_collector.youtube reply_expand clicked=4
+2026-08-17 21:03:09,029 INFO youtube_collector.youtube comments_dom_extract rows=153 replies=33
+2026-08-17 21:03:09,045 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=6 total=149 added=20 stable=0 loading=True
+2026-08-17 21:03:10,316 INFO youtube_collector.youtube reply_expand clicked=4
+2026-08-17 21:03:11,258 INFO youtube_collector.youtube comments_dom_extract rows=180 replies=40
+2026-08-17 21:03:11,280 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=7 total=174 added=25 stable=0 loading=True
+2026-08-17 21:03:12,550 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 21:03:13,501 INFO youtube_collector.youtube comments_dom_extract rows=190 replies=50
+2026-08-17 21:03:13,525 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=8 total=184 added=10 stable=0 loading=True
+2026-08-17 21:03:14,788 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 21:03:15,751 INFO youtube_collector.youtube comments_dom_extract rows=210 replies=50
+2026-08-17 21:03:15,779 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=9 total=204 added=20 stable=0 loading=True
+2026-08-17 21:03:17,049 INFO youtube_collector.youtube reply_expand clicked=2
+2026-08-17 21:03:18,033 INFO youtube_collector.youtube comments_dom_extract rows=251 replies=51
+2026-08-17 21:03:18,059 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=10 total=224 added=20 stable=0 loading=True
+2026-08-17 21:03:19,340 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 21:03:20,323 INFO youtube_collector.youtube comments_dom_extract rows=273 replies=53
+2026-08-17 21:03:20,354 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=11 total=224 added=0 stable=1 loading=True
+2026-08-17 21:03:21,628 INFO youtube_collector.youtube reply_expand clicked=2
+2026-08-17 21:03:22,616 INFO youtube_collector.youtube comments_dom_extract rows=293 replies=53
+2026-08-17 21:03:22,684 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=12 total=242 added=18 stable=0 loading=False
+2026-08-17 21:03:23,981 INFO youtube_collector.youtube reply_expand clicked=2
+2026-08-17 21:03:24,523 INFO youtube_collector.browser browser_close profile=.browser-profile
+2026-08-17 21:03:25,907 ERROR asyncio Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-08-17 21:03:25,907 ERROR asyncio Task was destroyed but it is pending!
+task: <Task cancelling name='Task-125' coro=<Page.wait_for_timeout() done, defined at D:\codex\sample_1\youtube_comment_collector_prompts\.venv\Lib\site-packages\playwright\_impl\_page.py:1141> wait_for=<Future finished result=None> cb=[SyncBase._sync.<locals>.<lambda>() at D:\codex\sample_1\youtube_comment_collector_prompts\.venv\Lib\site-packages\playwright\_impl\_sync_base.py:111]>
+2026-08-17 21:03:25,908 ERROR asyncio Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-08-17 21:03:25,908 ERROR asyncio Task was destroyed but it is pending!
+task: <Task cancelling name='Task-126' coro=<BrowserContext.close() running at D:\codex\sample_1\youtube_comment_collector_prompts\.venv\Lib\site-packages\playwright\_impl\_browser_context.py:581> wait_for=<Future finished result=None> cb=[SyncBase._sync.<locals>.<lambda>() at D:\codex\sample_1\youtube_comment_collector_prompts\.venv\Lib\site-packages\playwright\_impl\_sync_base.py:111]>
+2026-08-17 21:03:50,965 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 21:03:51,408 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 21:03:51,447 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 21:03:54,674 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 21:03:54,697 INFO youtube_collector.youtube comments_start video_id=nhygSMM1zgc url=https://www.youtube.com/watch?v=nhygSMM1zgc
+2026-08-17 21:04:01,959 INFO youtube_collector.youtube reply_expand clicked=3
+2026-08-17 21:04:02,872 INFO youtube_collector.youtube comments_dom_extract rows=23 replies=3
+2026-08-17 21:04:02,878 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=1 total=22 added=22 stable=0 loading=False
+2026-08-17 21:04:04,157 INFO youtube_collector.youtube reply_expand clicked=7
+2026-08-17 21:04:05,088 INFO youtube_collector.youtube comments_dom_extract rows=51 replies=11
+2026-08-17 21:04:05,096 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=2 total=50 added=28 stable=0 loading=False
+2026-08-17 21:04:06,365 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 21:04:07,298 INFO youtube_collector.youtube comments_dom_extract rows=57 replies=17
+2026-08-17 21:04:07,309 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=3 total=56 added=6 stable=0 loading=True
+2026-08-17 21:04:08,571 INFO youtube_collector.youtube comments_dom_extract rows=57 replies=17
+2026-08-17 21:04:08,583 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=4 total=56 added=0 stable=1 loading=True
+2026-08-17 21:04:09,828 INFO youtube_collector.youtube comments_dom_extract rows=57 replies=17
+2026-08-17 21:04:09,838 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=5 total=56 added=0 stable=2 loading=True
+2026-08-17 21:04:11,073 INFO youtube_collector.youtube comments_dom_extract rows=57 replies=17
+2026-08-17 21:04:11,082 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=6 total=56 added=0 stable=3 loading=True
+2026-08-17 21:04:12,310 INFO youtube_collector.youtube comments_dom_extract rows=57 replies=17
+2026-08-17 21:04:12,316 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=7 total=56 added=0 stable=4 loading=True
+2026-08-17 21:04:13,534 INFO youtube_collector.youtube reply_expand clicked=3
+2026-08-17 21:04:14,453 INFO youtube_collector.youtube comments_dom_extract rows=84 replies=24
+2026-08-17 21:04:14,462 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=8 total=82 added=26 stable=0 loading=False
+2026-08-17 21:04:15,730 INFO youtube_collector.youtube reply_expand clicked=3
+2026-08-17 21:04:16,669 INFO youtube_collector.youtube comments_dom_extract rows=111 replies=31
+2026-08-17 21:04:16,680 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=9 total=108 added=26 stable=0 loading=False
+2026-08-17 21:04:17,951 INFO youtube_collector.youtube reply_expand clicked=2
+2026-08-17 21:04:18,883 INFO youtube_collector.youtube comments_dom_extract rows=135 replies=35
+2026-08-17 21:04:18,896 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=10 total=131 added=23 stable=0 loading=False
+2026-08-17 21:04:20,188 INFO youtube_collector.youtube reply_expand clicked=4
+2026-08-17 21:04:21,125 INFO youtube_collector.youtube comments_dom_extract rows=155 replies=35
+2026-08-17 21:04:21,140 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=11 total=151 added=20 stable=0 loading=False
+2026-08-17 21:04:22,406 INFO youtube_collector.youtube reply_expand clicked=4
+2026-08-17 21:04:23,355 INFO youtube_collector.youtube comments_dom_extract rows=182 replies=42
+2026-08-17 21:04:23,372 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=12 total=176 added=25 stable=0 loading=False
+2026-08-17 21:04:24,632 INFO youtube_collector.youtube reply_expand clicked=2
+2026-08-17 21:04:25,595 INFO youtube_collector.youtube comments_dom_extract rows=222 replies=62
+2026-08-17 21:04:25,614 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=13 total=215 added=39 stable=0 loading=False
+2026-08-17 21:04:26,886 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 21:04:27,848 INFO youtube_collector.youtube comments_dom_extract rows=242 replies=62
+2026-08-17 21:04:27,868 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=14 total=234 added=19 stable=0 loading=False
+2026-08-17 21:04:29,142 INFO youtube_collector.youtube reply_expand clicked=2
+2026-08-17 21:04:30,113 INFO youtube_collector.youtube comments_dom_extract rows=262 replies=62
+2026-08-17 21:04:30,137 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=15 total=252 added=18 stable=0 loading=False
+2026-08-17 21:04:31,403 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 21:04:32,379 INFO youtube_collector.youtube comments_dom_extract rows=282 replies=62
+2026-08-17 21:04:32,405 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=16 total=270 added=18 stable=0 loading=False
+2026-08-17 21:04:33,736 INFO youtube_collector.youtube comments_dom_extract rows=302 replies=62
+2026-08-17 21:04:33,761 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=17 total=290 added=20 stable=0 loading=False
+2026-08-17 21:04:35,055 INFO youtube_collector.youtube reply_expand clicked=2
+2026-08-17 21:04:36,029 INFO youtube_collector.youtube comments_dom_extract rows=322 replies=62
+2026-08-17 21:04:36,056 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=18 total=308 added=18 stable=0 loading=False
+2026-08-17 21:04:37,434 INFO youtube_collector.youtube comments_dom_extract rows=343 replies=63
+2026-08-17 21:04:37,481 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=19 total=329 added=21 stable=0 loading=False
+2026-08-17 21:04:38,795 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 21:04:39,775 INFO youtube_collector.youtube comments_dom_extract rows=363 replies=63
+2026-08-17 21:04:39,805 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=20 total=349 added=20 stable=0 loading=False
+2026-08-17 21:04:41,096 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 21:04:42,086 INFO youtube_collector.youtube comments_dom_extract rows=383 replies=63
+2026-08-17 21:04:42,117 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=21 total=369 added=20 stable=0 loading=False
+2026-08-17 21:04:43,488 INFO youtube_collector.youtube comments_dom_extract rows=403 replies=63
+2026-08-17 21:04:43,519 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=22 total=389 added=20 stable=0 loading=False
+2026-08-17 21:04:44,941 INFO youtube_collector.youtube comments_dom_extract rows=423 replies=63
+2026-08-17 21:04:44,976 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=23 total=409 added=20 stable=0 loading=False
+2026-08-17 21:04:46,352 INFO youtube_collector.youtube comments_dom_extract rows=443 replies=63
+2026-08-17 21:04:46,408 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=24 total=429 added=20 stable=0 loading=False
+2026-08-17 21:04:48,076 INFO youtube_collector.youtube comments_dom_extract rows=463 replies=63
+2026-08-17 21:04:48,114 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=25 total=449 added=20 stable=0 loading=False
+2026-08-17 21:04:49,570 INFO youtube_collector.youtube comments_dom_extract rows=483 replies=63
+2026-08-17 21:04:49,609 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=26 total=469 added=20 stable=0 loading=False
+2026-08-17 21:04:51,024 INFO youtube_collector.youtube comments_dom_extract rows=503 replies=63
+2026-08-17 21:04:51,071 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=27 total=489 added=20 stable=0 loading=False
+2026-08-17 21:04:52,484 INFO youtube_collector.youtube comments_dom_extract rows=521 replies=63
+2026-08-17 21:04:52,524 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=28 total=507 added=18 stable=0 loading=False
+2026-08-17 21:04:53,937 INFO youtube_collector.youtube comments_dom_extract rows=521 replies=63
+2026-08-17 21:04:53,978 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=29 total=507 added=0 stable=1 loading=False
+2026-08-17 21:04:55,373 INFO youtube_collector.youtube comments_dom_extract rows=521 replies=63
+2026-08-17 21:04:55,414 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=30 total=507 added=0 stable=2 loading=False
+2026-08-17 21:04:56,796 INFO youtube_collector.youtube comments_dom_extract rows=521 replies=63
+2026-08-17 21:04:56,842 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=31 total=507 added=0 stable=3 loading=False
+2026-08-17 21:04:58,234 INFO youtube_collector.youtube comments_dom_extract rows=521 replies=63
+2026-08-17 21:04:58,274 INFO youtube_collector.youtube comments_progress video_id=nhygSMM1zgc round=32 total=507 added=0 stable=4 loading=False
+2026-08-17 21:04:58,274 INFO youtube_collector.youtube comments_complete video_id=nhygSMM1zgc before_dedupe=507 after_dedupe=507 replies=59
+2026-08-17 21:04:58,298 INFO youtube_collector.youtube comments_start video_id=GSN0MJF_LLM url=https://www.youtube.com/watch?v=GSN0MJF_LLM
+2026-08-17 21:05:05,766 INFO youtube_collector.youtube reply_expand clicked=4
+2026-08-17 21:05:06,681 INFO youtube_collector.youtube comments_dom_extract rows=30 replies=10
+2026-08-17 21:05:06,690 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=1 total=28 added=28 stable=0 loading=False
+2026-08-17 21:05:07,972 INFO youtube_collector.youtube reply_expand clicked=3
+2026-08-17 21:05:08,893 INFO youtube_collector.youtube comments_dom_extract rows=52 replies=12
+2026-08-17 21:05:08,903 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=2 total=50 added=22 stable=0 loading=False
+2026-08-17 21:05:10,197 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 21:05:11,122 INFO youtube_collector.youtube comments_dom_extract rows=72 replies=12
+2026-08-17 21:05:11,132 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=3 total=69 added=19 stable=0 loading=False
+2026-08-17 21:05:12,382 INFO youtube_collector.youtube reply_expand clicked=2
+2026-08-17 21:05:13,329 INFO youtube_collector.youtube comments_dom_extract rows=92 replies=12
+2026-08-17 21:05:13,362 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=4 total=89 added=20 stable=0 loading=False
+2026-08-17 21:05:14,625 INFO youtube_collector.youtube reply_expand clicked=10
+2026-08-17 21:05:15,560 INFO youtube_collector.youtube comments_dom_extract rows=114 replies=14
+2026-08-17 21:05:15,572 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=5 total=110 added=21 stable=0 loading=False
+2026-08-17 21:05:17,056 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 21:05:17,990 INFO youtube_collector.youtube comments_dom_extract rows=124 replies=16
+2026-08-17 21:05:18,004 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=6 total=119 added=9 stable=0 loading=False
+2026-08-17 21:05:19,304 INFO youtube_collector.youtube comments_dom_extract rows=125 replies=17
+2026-08-17 21:05:19,324 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=7 total=120 added=1 stable=0 loading=False
+2026-08-17 21:05:20,642 INFO youtube_collector.youtube comments_dom_extract rows=125 replies=17
+2026-08-17 21:05:20,656 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=8 total=120 added=0 stable=1 loading=False
+2026-08-17 21:05:21,940 INFO youtube_collector.youtube comments_dom_extract rows=125 replies=17
+2026-08-17 21:05:21,953 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=9 total=120 added=0 stable=2 loading=False
+2026-08-17 21:05:23,199 INFO youtube_collector.youtube comments_dom_extract rows=125 replies=17
+2026-08-17 21:05:23,211 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=10 total=120 added=0 stable=3 loading=False
+2026-08-17 21:05:24,462 INFO youtube_collector.youtube comments_dom_extract rows=125 replies=17
+2026-08-17 21:05:24,475 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=11 total=120 added=0 stable=4 loading=False
+2026-08-17 21:05:24,475 INFO youtube_collector.youtube comments_complete video_id=GSN0MJF_LLM before_dedupe=120 after_dedupe=120 replies=16
+2026-08-17 21:05:24,534 INFO youtube_collector.youtube comments_start video_id=8PJ3QJMTS7E url=https://www.youtube.com/watch?v=8PJ3QJMTS7E
+2026-08-17 21:05:31,182 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:05:31,185 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 21:05:32,469 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:05:32,472 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 21:05:33,699 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:05:33,703 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 21:05:34,928 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:05:34,932 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 21:05:36,157 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:05:36,162 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 21:05:36,162 INFO youtube_collector.youtube comments_complete video_id=8PJ3QJMTS7E before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 21:05:36,219 INFO youtube_collector.youtube comments_start video_id=KErmNlKrNxY url=https://www.youtube.com/watch?v=KErmNlKrNxY
+2026-08-17 21:05:42,412 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:05:42,415 INFO youtube_collector.youtube comments_progress video_id=KErmNlKrNxY round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 21:05:42,433 INFO youtube_collector.browser browser_close profile=.browser-profile
+2026-08-17 21:05:58,998 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 21:05:59,464 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 21:05:59,507 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 21:06:02,362 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 21:06:02,362 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 21:06:04,803 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=5
+2026-08-17 21:06:04,816 INFO youtube_collector.youtube comments_start video_id=8PJ3QJMTS7E url=https://www.youtube.com/watch?v=8PJ3QJMTS7E
+2026-08-17 21:06:11,111 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:06:11,115 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 21:06:12,353 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:06:12,357 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 21:06:13,583 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:06:13,587 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 21:06:14,065 INFO youtube_collector.browser browser_close profile=.browser-profile
+2026-08-17 21:06:16,973 ERROR asyncio Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-08-17 21:06:16,973 ERROR asyncio Task was destroyed but it is pending!
+task: <Task cancelling name='Task-66' coro=<Page.wait_for_timeout() done, defined at D:\codex\sample_1\youtube_comment_collector_prompts\.venv\Lib\site-packages\playwright\_impl\_page.py:1141> wait_for=<Future finished result=None> cb=[SyncBase._sync.<locals>.<lambda>() at D:\codex\sample_1\youtube_comment_collector_prompts\.venv\Lib\site-packages\playwright\_impl\_sync_base.py:111]>
+2026-08-17 21:06:16,974 ERROR asyncio Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-08-17 21:06:16,974 ERROR asyncio Task was destroyed but it is pending!
+task: <Task cancelling name='Task-67' coro=<BrowserContext.close() running at D:\codex\sample_1\youtube_comment_collector_prompts\.venv\Lib\site-packages\playwright\_impl\_browser_context.py:581> wait_for=<Future finished result=None> cb=[SyncBase._sync.<locals>.<lambda>() at D:\codex\sample_1\youtube_comment_collector_prompts\.venv\Lib\site-packages\playwright\_impl\_sync_base.py:111]>
+2026-08-17 21:09:20,295 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 21:09:20,786 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 21:09:20,819 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 21:09:23,723 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 21:09:23,723 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 21:09:26,440 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=5
+2026-08-17 21:09:26,454 INFO youtube_collector.youtube comments_start video_id=kY_Bl6GJyMc url=https://www.youtube.com/watch?v=kY_Bl6GJyMc
+2026-08-17 21:09:32,807 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:32,811 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 21:09:34,050 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:34,054 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 21:09:35,279 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:35,282 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 21:09:36,507 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:36,511 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 21:09:37,737 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:37,742 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 21:09:37,742 INFO youtube_collector.youtube comments_complete video_id=kY_Bl6GJyMc before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 21:09:37,756 INFO youtube_collector.youtube comments_start video_id=8PJ3QJMTS7E url=https://www.youtube.com/watch?v=8PJ3QJMTS7E
+2026-08-17 21:09:44,409 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:44,412 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 21:09:45,654 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:45,658 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 21:09:46,880 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:46,884 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 21:09:48,111 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:48,119 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 21:09:49,337 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:49,342 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 21:09:49,343 INFO youtube_collector.youtube comments_complete video_id=8PJ3QJMTS7E before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 21:09:49,355 INFO youtube_collector.youtube comments_start video_id=_RS5e4Aoe-s url=https://www.youtube.com/watch?v=_RS5e4Aoe-s
+2026-08-17 21:09:56,212 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:56,215 INFO youtube_collector.youtube comments_progress video_id=_RS5e4Aoe-s round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 21:09:57,460 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:57,465 INFO youtube_collector.youtube comments_progress video_id=_RS5e4Aoe-s round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 21:09:58,685 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:58,690 INFO youtube_collector.youtube comments_progress video_id=_RS5e4Aoe-s round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 21:09:59,914 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:09:59,925 INFO youtube_collector.youtube comments_progress video_id=_RS5e4Aoe-s round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 21:10:01,141 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:10:01,145 INFO youtube_collector.youtube comments_progress video_id=_RS5e4Aoe-s round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 21:10:01,145 INFO youtube_collector.youtube comments_complete video_id=_RS5e4Aoe-s before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 21:10:01,157 INFO youtube_collector.youtube comments_start video_id=O0NuAD1zGfU url=https://www.youtube.com/watch?v=O0NuAD1zGfU
+2026-08-17 21:10:07,258 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 21:10:07,262 INFO youtube_collector.youtube comments_progress video_id=O0NuAD1zGfU round=1 total=0 added=0 stable=1 loading=False
+2026-08-17 21:10:08,483 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 21:10:08,487 INFO youtube_collector.youtube comments_progress video_id=O0NuAD1zGfU round=2 total=0 added=0 stable=2 loading=False
+2026-08-17 21:10:09,711 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 21:10:09,715 INFO youtube_collector.youtube comments_progress video_id=O0NuAD1zGfU round=3 total=0 added=0 stable=3 loading=False
+2026-08-17 21:10:10,940 INFO youtube_collector.youtube comments_dom_extract rows=0 replies=0
+2026-08-17 21:10:10,945 INFO youtube_collector.youtube comments_progress video_id=O0NuAD1zGfU round=4 total=0 added=0 stable=4 loading=False
+2026-08-17 21:10:10,945 INFO youtube_collector.youtube comments_complete video_id=O0NuAD1zGfU before_dedupe=0 after_dedupe=0 replies=0
+2026-08-17 21:10:10,968 INFO youtube_collector.youtube comments_start video_id=nhygSMM1zgc url=https://www.youtube.com/watch?v=nhygSMM1zgc
+2026-08-17 21:10:46,726 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 21:10:47,162 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 21:10:47,201 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 21:10:49,136 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 21:10:49,136 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 21:10:51,848 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=5
+2026-08-17 21:10:51,862 INFO youtube_collector.youtube comments_start video_id=kY_Bl6GJyMc url=https://www.youtube.com/watch?v=kY_Bl6GJyMc
+2026-08-17 21:10:58,401 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:10:58,404 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 21:10:59,644 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:10:59,648 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 21:11:00,873 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:00,877 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 21:11:02,101 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:02,105 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 21:11:03,331 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:03,334 INFO youtube_collector.youtube comments_progress video_id=kY_Bl6GJyMc round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 21:11:03,334 INFO youtube_collector.youtube comments_complete video_id=kY_Bl6GJyMc before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 21:11:03,346 INFO youtube_collector.youtube comments_start video_id=8PJ3QJMTS7E url=https://www.youtube.com/watch?v=8PJ3QJMTS7E
+2026-08-17 21:11:10,326 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:10,329 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 21:11:11,569 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:11,573 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 21:11:12,801 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:12,804 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 21:11:14,029 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:14,034 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 21:11:15,258 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:15,263 INFO youtube_collector.youtube comments_progress video_id=8PJ3QJMTS7E round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 21:11:15,263 INFO youtube_collector.youtube comments_complete video_id=8PJ3QJMTS7E before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 21:11:15,275 INFO youtube_collector.youtube comments_start video_id=hgEYeSwIcxk url=https://www.youtube.com/watch?v=hgEYeSwIcxk
+2026-08-17 21:11:21,590 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:11:21,596 INFO youtube_collector.youtube comments_progress video_id=hgEYeSwIcxk round=1 total=4 added=4 stable=0 loading=False
+2026-08-17 21:11:22,833 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:11:22,836 INFO youtube_collector.youtube comments_progress video_id=hgEYeSwIcxk round=2 total=4 added=0 stable=1 loading=False
+2026-08-17 21:11:24,065 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:11:24,069 INFO youtube_collector.youtube comments_progress video_id=hgEYeSwIcxk round=3 total=4 added=0 stable=2 loading=False
+2026-08-17 21:11:25,292 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:11:25,296 INFO youtube_collector.youtube comments_progress video_id=hgEYeSwIcxk round=4 total=4 added=0 stable=3 loading=False
+2026-08-17 21:11:26,528 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:11:26,539 INFO youtube_collector.youtube comments_progress video_id=hgEYeSwIcxk round=5 total=4 added=0 stable=4 loading=False
+2026-08-17 21:11:26,539 INFO youtube_collector.youtube comments_complete video_id=hgEYeSwIcxk before_dedupe=4 after_dedupe=4 replies=0
+2026-08-17 21:11:26,555 INFO youtube_collector.youtube comments_start video_id=IWSdSgnIhpY url=https://www.youtube.com/watch?v=IWSdSgnIhpY
+2026-08-17 21:11:32,881 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:32,884 INFO youtube_collector.youtube comments_progress video_id=IWSdSgnIhpY round=1 total=2 added=2 stable=0 loading=False
+2026-08-17 21:11:34,124 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:34,128 INFO youtube_collector.youtube comments_progress video_id=IWSdSgnIhpY round=2 total=2 added=0 stable=1 loading=False
+2026-08-17 21:11:35,355 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:35,359 INFO youtube_collector.youtube comments_progress video_id=IWSdSgnIhpY round=3 total=2 added=0 stable=2 loading=False
+2026-08-17 21:11:36,584 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:36,588 INFO youtube_collector.youtube comments_progress video_id=IWSdSgnIhpY round=4 total=2 added=0 stable=3 loading=False
+2026-08-17 21:11:37,813 INFO youtube_collector.youtube comments_dom_extract rows=2 replies=0
+2026-08-17 21:11:37,816 INFO youtube_collector.youtube comments_progress video_id=IWSdSgnIhpY round=5 total=2 added=0 stable=4 loading=False
+2026-08-17 21:11:37,817 INFO youtube_collector.youtube comments_complete video_id=IWSdSgnIhpY before_dedupe=2 after_dedupe=2 replies=0
+2026-08-17 21:11:37,828 INFO youtube_collector.youtube comments_start video_id=lZ0BoKXKEXg url=https://www.youtube.com/watch?v=lZ0BoKXKEXg
+2026-08-17 21:11:44,154 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:11:44,159 INFO youtube_collector.youtube comments_progress video_id=lZ0BoKXKEXg round=1 total=4 added=4 stable=0 loading=False
+2026-08-17 21:11:45,403 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:11:45,406 INFO youtube_collector.youtube comments_progress video_id=lZ0BoKXKEXg round=2 total=4 added=0 stable=1 loading=False
+2026-08-17 21:11:46,631 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:11:46,635 INFO youtube_collector.youtube comments_progress video_id=lZ0BoKXKEXg round=3 total=4 added=0 stable=2 loading=False
+2026-08-17 21:11:47,861 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:11:47,866 INFO youtube_collector.youtube comments_progress video_id=lZ0BoKXKEXg round=4 total=4 added=0 stable=3 loading=False
+2026-08-17 21:11:49,089 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:11:49,093 INFO youtube_collector.youtube comments_progress video_id=lZ0BoKXKEXg round=5 total=4 added=0 stable=4 loading=False
+2026-08-17 21:11:49,093 INFO youtube_collector.youtube comments_complete video_id=lZ0BoKXKEXg before_dedupe=4 after_dedupe=4 replies=0
+2026-08-17 21:11:49,105 INFO youtube_collector.browser browser_close profile=.browser-profile
+2026-08-17 21:11:49,635 ERROR root qa_error no reply relation collected
+2026-08-17 21:13:02,710 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 21:13:03,142 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 21:13:03,175 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 21:13:04,978 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 21:13:04,995 INFO root resume_skip video_id=kY_Bl6GJyMc
+2026-08-17 21:13:04,995 INFO root resume_skip video_id=8PJ3QJMTS7E
+2026-08-17 21:13:04,995 INFO root resume_skip video_id=hgEYeSwIcxk
+2026-08-17 21:13:04,995 INFO root resume_skip video_id=IWSdSgnIhpY
+2026-08-17 21:13:04,995 INFO root resume_skip video_id=lZ0BoKXKEXg
+2026-08-17 21:13:04,995 INFO youtube_collector.browser browser_close profile=.browser-profile
+2026-08-17 21:13:05,495 ERROR root qa_error no reply relation collected
+2026-08-17 21:16:40,197 INFO youtube_collector.browser browser_start profile=.browser-profile headless=True
+2026-08-17 21:16:40,644 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 21:16:40,681 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 → 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 21:16:46,146 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 21:16:46,147 INFO youtube_collector.youtube search_start keyword='Kim cương' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 21:16:50,963 INFO youtube_collector.youtube search_complete keyword='Kim cương' found=5
+2026-08-17 21:16:50,981 INFO youtube_collector.youtube comments_start video_id=hgEYeSwIcxk url=https://www.youtube.com/watch?v=hgEYeSwIcxk
+2026-08-17 21:16:57,410 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:16:57,415 INFO youtube_collector.youtube comments_progress video_id=hgEYeSwIcxk round=1 total=4 added=4 stable=0 loading=False
+2026-08-17 21:16:58,688 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:16:58,708 INFO youtube_collector.youtube comments_progress video_id=hgEYeSwIcxk round=2 total=4 added=0 stable=1 loading=False
+2026-08-17 21:16:59,932 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:16:59,937 INFO youtube_collector.youtube comments_progress video_id=hgEYeSwIcxk round=3 total=4 added=0 stable=2 loading=False
+2026-08-17 21:17:01,158 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:17:01,162 INFO youtube_collector.youtube comments_progress video_id=hgEYeSwIcxk round=4 total=4 added=0 stable=3 loading=False
+2026-08-17 21:17:02,384 INFO youtube_collector.youtube comments_dom_extract rows=4 replies=0
+2026-08-17 21:17:02,389 INFO youtube_collector.youtube comments_progress video_id=hgEYeSwIcxk round=5 total=4 added=0 stable=4 loading=False
+2026-08-17 21:17:02,389 INFO youtube_collector.youtube comments_complete video_id=hgEYeSwIcxk before_dedupe=4 after_dedupe=4 replies=0
+2026-08-17 21:17:02,404 INFO youtube_collector.youtube comments_start video_id=kY_Bl6GJyMc url=https://www.youtube.com/watch?v=kY_Bl6GJyMc

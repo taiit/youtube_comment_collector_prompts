@@ -1,0 +1,10 @@
+2026-08-17 20:51:42,440 INFO youtube_collector.browser browser_start profile=.browser-profile-resume-test3 headless=True
+2026-08-17 20:51:43,432 INFO httpx HTTP Request: GET https://pypi.org/pypi/cloakbrowser/json "HTTP/1.1 200 OK"
+2026-08-17 20:51:43,477 WARNING cloakbrowser Update available: cloakbrowser 0.5.1 \u2192 0.5.7. Run: pip install --upgrade cloakbrowser
+2026-08-17 20:51:48,202 INFO youtube_collector.browser browser_health status=ok url=https://www.youtube.com/
+2026-08-17 20:51:48,221 INFO youtube_collector.youtube search_start keyword='Kim c\u01b0\u01a1ng' url=https://www.youtube.com/results?search_query=Kim+c%C6%B0%C6%A1ng
+2026-08-17 20:51:52,255 INFO youtube_collector.youtube search_complete keyword='Kim c\u01b0\u01a1ng' found=3
+2026-08-17 20:51:52,699 INFO youtube_collector.youtube comments_start video_id=GSN0MJF_LLM url=https://www.youtube.com/watch?v=GSN0MJF_LLM
+2026-08-17 20:51:59,224 INFO youtube_collector.youtube reply_expand clicked=1
+2026-08-17 20:52:00,142 INFO youtube_collector.youtube comments_dom_extract rows=20 replies=0
+2026-08-17 20:52:00,151 INFO youtube_collector.youtube comments_progress video_id=GSN0MJF_LLM round=1 total=19 added=19 stable=0 loading=True

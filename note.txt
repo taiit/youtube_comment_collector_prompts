@@ -1,0 +1,6 @@
+create youtube_collector GUI version
+
+Run:
+.\.venv\Scripts\python.exe -m youtube_collector.gui
+
+please support vietnamese charactor in live log

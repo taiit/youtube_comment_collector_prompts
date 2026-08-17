@@ -1,1 +1,8 @@
-.venv
+.venv/
+.browser-profile*
+output*
+__pycache__/
+.pytest_cache/
+.pytest-tmp/
+.test-artifacts/
+*.pyc
